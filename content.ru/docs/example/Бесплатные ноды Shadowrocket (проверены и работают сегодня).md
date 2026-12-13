@@ -8,7 +8,7 @@ tags: ["Shadowrocket", "Бесплатные ноды", "Бесплатный VP
 keywords: ["бесплатные ноды Shadowrocket", "Shadowrocket бесплатно", "бесплатная подписка ноды", "бесплатный VPN", "ноды Shadowrocket"]
 ---
 
-# Бесплатные ноды Shadowrocket (обновлено 03/12/2026)
+# Бесплатные ноды Shadowrocket (обновлено 13/12/2026)
 
 > **Статус: проверены и работают сегодня**　·　**Частота обновления: собираются и обновляются вручную каждый день**
 
@@ -34,15 +34,15 @@ keywords: ["бесплатные ноды Shadowrocket", "Shadowrocket бесп�
 Инструкция по импорту — в разделе [Инструкция по импорту в Shadowrocket](#3-instrukciya-po-importu-v-shadowrocket) ниже.
 
 ```text
-vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.10.87:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.60.167:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://eeb6823c-b926-4ea2-866a-5542edd26e59@cf.130519.xyz:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com
-vless://2e065d01-2ac9-48d7-bc4f-c1e3e6ef3de4@153.76.185.161:3090?encryption=none&security=none&type=grpc&authority=&serviceName=vless&mode=multi#%F0%9F%87%A8%F0%9F%87%BFCZ%E6%8D%B7%E5%85%8B%E4%B8%A8yoyapai.com
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERGOVx1RDgzQ1x1RERFRFRI5rOw5Zu9IiwNCiAgImFkZCI6ICJ3d3cudHJ1ZS50aCIsDQogICJwb3J0IjogIjgwIiwNCiAgImlkIjogImExNTBkNTU0LWU5NjItNDYzMi04MjlmLWVlNTgzYWRhM2Y5NSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiZDdwdTVtenI5YzRiMC5jbG91ZGZyb250Lm5ldCIsDQogICJwYXRoIjogIi9odHVuIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9
-vless://8d2cbffd-43d0-458d-906b-7c54b7b51f38@199.232.78.120:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=fraboijji.global.ssl.fastly.net.&path=%2F#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-vless://664f65f4-33b3-43a3-b9e5-68192d1d428e@201.4.73.21:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=granite-orchard.cdn.cachefleet.com&fp=chrome&pbk=ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE&sid=8691df964f0bebcb&type=tcp&headerType=none#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-vless://664f65f4-33b3-43a3-b9e5-68192d1d428e@201.4.73.21:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=granite-orchard.cdn.cachefleet.com&fp=firefox&pbk=ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE&sid=8691df964f0bebcb&type=tcp&headerType=none#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-vless://664f65f4-33b3-43a3-b9e5-68192d1d428e@201.4.73.21:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=granite-orchard.cdn.cachefleet.com&fp=chrome&pbk=ql7l6Vw5DFt5ZJeGE6ZxsM1kcIvZabxQVr8zkoPJoUE&sid=8691df964f0bebcb&type=tcp&headerType=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@64.49.12.160:49449?security=reality&sni=firefox.com&encryption=mlkem768x25519plus.native.0rtt.O-TIwxkPQkMV1zt2_Hz9ilAvacsVWb_-p2rjU403YUg&type=xhttp&host=firefox.com&path=%2F&fp=chrome&pbk=kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs&sid=72e9a40fc021f365#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%203773
+vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.30.216:443?security=reality&sni=zaermkrqrd.blog-forme.ru&fp=firefox&pbk=itwNAQkP0QD5oShKeR8LDWG7mVWU4ncOHrPG6tfaxns&sid=9d05fddce9180777&type=xhttp&path=%2Fstream%2Fzaermkrqrd&mode=packet-up#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%204974
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.oxaeprivett.online&pbk=1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk&sid=a1b2c3d4e5f601&fp=firefox#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%202931
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%E8%8A%82%E7%82%B9%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-12
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#IT%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%911
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#%F0%9F%87%AE%F0%9F%87%B9IT%E6%84%8F%E5%A4%A7%E5%88%A9%E4%B8%A8yoyapai.com
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#🇮🇹 @EXPRESSVPN_420
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:4443?mode=auto&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&encryption=none&pbk=DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo&host=48.102.143.203&fp=firefox&type=xhttp&sni=www.oxaeprivett.online&sid=a1b2c3d4e5f602#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%201783
 ```
 
 
