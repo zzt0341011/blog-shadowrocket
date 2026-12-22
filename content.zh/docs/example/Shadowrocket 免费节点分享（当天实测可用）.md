@@ -8,7 +8,7 @@ tags: ["Shadowrocket", "免费节点", "小火箭", "免费机场", "科学上�
 keywords: ["Shadowrocket免费节点", "小火箭免费节点", "免费订阅节点", "免费机场", "shadowrocket节点分享"]
 ---
 
-# Shadowrocket 免费节点分享（2026年12月13日更新）
+# Shadowrocket 免费节点分享（2026年12月22日更新）
 
 > **状态：当天实测可用**　·　**更新频率：每日手动收集更新**
 
@@ -34,15 +34,13 @@ keywords: ["Shadowrocket免费节点", "小火箭免费节点", "免费订阅节
 导入方法见下方[小火箭导入教程](#三shadowrocket-小火箭导入教程)。
 
 ```text
-vless://e82fb509-5254-438d-a724-cbc2c8e79adc@64.49.12.160:49449?security=reality&sni=firefox.com&encryption=mlkem768x25519plus.native.0rtt.O-TIwxkPQkMV1zt2_Hz9ilAvacsVWb_-p2rjU403YUg&type=xhttp&host=firefox.com&path=%2F&fp=chrome&pbk=kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs&sid=72e9a40fc021f365#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%203773
-vless://9acefc01-f649-42f8-a09e-9d62414f140b@217.60.30.216:443?security=reality&sni=zaermkrqrd.blog-forme.ru&fp=firefox&pbk=itwNAQkP0QD5oShKeR8LDWG7mVWU4ncOHrPG6tfaxns&sid=9d05fddce9180777&type=xhttp&path=%2Fstream%2Fzaermkrqrd&mode=packet-up#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%204974
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA
-vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.oxaeprivett.online&pbk=1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk&sid=a1b2c3d4e5f601&fp=firefox#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%202931
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%E8%8A%82%E7%82%B9%E6%97%A5%E6%9C%9F%EF%BC%9A2026-12-12
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#IT%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%911
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#%F0%9F%87%AE%F0%9F%87%B9IT%E6%84%8F%E5%A4%A7%E5%88%A9%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#🇮🇹 @EXPRESSVPN_420
-vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@48.102.143.203:4443?mode=auto&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&encryption=none&pbk=DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo&host=48.102.143.203&fp=firefox&type=xhttp&sni=www.oxaeprivett.online&sid=a1b2c3d4e5f602#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%201783
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqfCfh6pERV8xMHwzLjBNQi9zIiwgImFkZCI6ICIxNTEuMjQyLjMxLjk4IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZX0=
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqPCfh6ZDQV8xfDMuOE1CL3MiLCAiYWRkIjogIjE3OC45My4yMTIuMjE1IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZX0=
+vless://f1e25731-9a46-4945-a39d-ded9089a2bdd@144.31.223.80:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=decotrend.pro&fp=firefox&pbk=pXuKNyiEKMBZp2fchWoW4aWckHbyonUa_Czk4ENvLXM&sid=c07fc4528b2ddf3c&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%206816
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.191.111.7:52014?security=reality&type=tcp&packetEncoding=none&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#BE%20-%20zhuhai.uk%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.198:19999#DE%E3%80%90%E9%AB%98%E9%80%9F%E8%8A%82%E7%82%B9%EF%BC%9Ahttps%3A//vip.a3f.xyz%E3%80%919
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.88.63:19999#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8%20%7C%20SWE
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&insecure=1&allowInsecure=1&type=tcp#%F0%9F%87%B9%F0%9F%87%BCTW%E5%8F%B0%E6%B9%BE%E4%B8%A8yoyapai.com
 ```
 
 
